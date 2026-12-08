@@ -1,0 +1,118 @@
+P  JOB   PiCam2W                                                                
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 Net-(CameraButton1-Pad1)                                          
+P  NNAMEM0001 Net-(PowerSwitch1-B)                                              
+P  NNAMEM0002 unconnected-(PowerSwitch1-C-Pad3)                                 
+P  NNAMEM0003 unconnected-(RaspberryPiGPIO1-Pad10)                              
+P  NNAMEM0004 unconnected-(RaspberryPiGPIO1-Pad13)                              
+P  NNAMEM0005 unconnected-(RaspberryPiGPIO1-Pad14)                              
+P  NNAMEM0006 unconnected-(RaspberryPiGPIO1-Pad16)                              
+P  NNAMEM0007 unconnected-(RaspberryPiGPIO1-Pad17)                              
+P  NNAMEM0008 unconnected-(RaspberryPiGPIO1-Pad20)                              
+P  NNAMEM0009 unconnected-(RaspberryPiGPIO1-Pad21)                              
+P  NNAMEM000A unconnected-(RaspberryPiGPIO1-Pad25)                              
+P  NNAMEM000B unconnected-(RaspberryPiGPIO1-Pad26)                              
+P  NNAMEM000C unconnected-(RaspberryPiGPIO1-Pad27)                              
+P  NNAMEM000D unconnected-(RaspberryPiGPIO1-Pad28)                              
+P  NNAMEM000E unconnected-(RaspberryPiGPIO1-Pad29)                              
+P  NNAMEM000F unconnected-(RaspberryPiGPIO1-Pad3)                               
+P  NNAMEM000G unconnected-(RaspberryPiGPIO1-Pad30)                              
+P  NNAMEM000H unconnected-(RaspberryPiGPIO1-Pad31)                              
+P  NNAMEM000I unconnected-(RaspberryPiGPIO1-Pad32)                              
+P  NNAMEM000J unconnected-(RaspberryPiGPIO1-Pad33)                              
+P  NNAMEM000K unconnected-(RaspberryPiGPIO1-Pad34)                              
+P  NNAMEM000L unconnected-(RaspberryPiGPIO1-Pad35)                              
+P  NNAMEM000M unconnected-(RaspberryPiGPIO1-Pad36)                              
+P  NNAMEM000N unconnected-(RaspberryPiGPIO1-Pad37)                              
+P  NNAMEM000O unconnected-(RaspberryPiGPIO1-Pad38)                              
+P  NNAMEM000P unconnected-(RaspberryPiGPIO1-Pad39)                              
+P  NNAMEM000Q unconnected-(RaspberryPiGPIO1-Pad4)                               
+P  NNAMEM000R unconnected-(RaspberryPiGPIO1-Pad40)                              
+P  NNAMEM000S unconnected-(RaspberryPiGPIO1-Pad5)                               
+P  NNAMEM000T unconnected-(RaspberryPiGPIO1-Pad7)                               
+P  NNAMEM000U unconnected-(RaspberryPiGPIO1-Pad8)                               
+P  NNAMEM000V unconnected-(U1-VBAT-Pad3)                                        
+P  NNAMEM000W unconnected-(U1-VBUS-Pad1)                                        
+P  NNAMEM000X unconnected-(U1-VLIPO-Pad2)                                       
+317+3V3             C1    -1    D0315PA00X+067687Y-054914X0630Y0000R270 S0      
+317+3V3             C2    -1    D0315PA00X+070499Y-054914X0630Y0000R270 S0      
+317+3V3             Raspbe-1    D0394PA00X+039151Y-054611X0669Y0669R270 S0      
+317+5V              C3    -1    D0315PA00X+073312Y-054868X0630Y0630R270 S0      
+317+5V              Raspbe-2    D0394PA00X+039151Y-055611X0669Y0669R270 S0      
+317+5V              U1    -8    D0394PA00X+065074Y-016180X0594Y0000R180 S0      
+317+5V              Displa-1    D0394PA00X+075606Y-032693X0669Y0669R180 S0      
+317/BUSY            Raspbe-18   D0394PA00X+047151Y-055611X0669Y0669R270 S0      
+317/BUSY            Displa-8    D0394PA00X+075606Y-039693X0669Y0000R180 S0      
+317/CLK             Raspbe-23   D0394PA00X+050151Y-054611X0669Y0669R270 S0      
+317/CLK             Displa-4    D0394PA00X+075606Y-035693X0669Y0000R180 S0      
+317/CS              Raspbe-24   D0394PA00X+050151Y-055611X0669Y0669R270 S0      
+317/CS              Displa-5    D0394PA00X+075606Y-036693X0669Y0000R180 S0      
+317/DC              Raspbe-22   D0394PA00X+049151Y-055611X0669Y0669R270 S0      
+317/DC              Displa-6    D0394PA00X+075606Y-037693X0669Y0000R180 S0      
+317/DIN             Raspbe-19   D0394PA00X+048151Y-054611X0669Y0669R270 S0      
+317/DIN             Displa-3    D0394PA00X+075606Y-034693X0669Y0000R180 S0      
+317/RST             Raspbe-11   D0394PA00X+044151Y-054611X0669Y0669R270 S0      
+317/RST             Displa-7    D0394PA00X+075606Y-038693X0669Y0000R180 S0      
+317GND              C1    -2    D0315PA00X+067687Y-053930X0630Y0000R270 S0      
+317GND              C3    -2    D0315PA00X+073312Y-053883X0630Y0000R270 S0      
+317GND              C2    -2    D0315PA00X+070499Y-053930X0630Y0000R270 S0      
+317GND              Raspbe-6    D0394PA00X+041151Y-055611X0669Y0669R270 S0      
+317GND              Raspbe-9    D0394PA00X+043151Y-054611X0669Y0669R270 S0      
+317GND              U1    -5    D0394PA00X+068074Y-016180X0594Y0000R180 S0      
+317GND              U1    -7    D0394PA00X+066074Y-016180X0594Y0000R180 S0      
+317GND              PowerS-1    D0354PA00X+048927Y-018548X0554Y0554R270 S0      
+317GND              Displa-2    D0394PA00X+075606Y-033693X0669Y0000R180 S0      
+317GND              Camera-2    D0512PA00X+046209Y-018456X1260Y0748R180 S0      
+317GND              Camera-2    D0512PA00X+041288Y-018456X1260Y0748R180 S0      
+317M0000            Raspbe-12   D0394PA00X+044151Y-055611X0669Y0669R270 S0      
+317M0000            Camera-1    D0512PA00X+046209Y-016488X1260Y0748R180 S0      
+317M0000            Camera-1    D0512PA00X+041288Y-016488X1260Y0748R180 S0      
+317M0001            U1    -4    D0394PA00X+069074Y-016180X0594Y0000R180 S0      
+317M0001            PowerS-2    D0354PA00X+048927Y-017564X0554Y0000R270 S0      
+317M0002            PowerS-3    D0354PA00X+048927Y-016580X0554Y0000R270 S0      
+317M0003            Raspbe-10   D0394PA00X+043151Y-055611X0669Y0669R270 S0      
+317M0004            Raspbe-13   D0394PA00X+045151Y-054611X0669Y0669R270 S0      
+317M0005            Raspbe-14   D0394PA00X+045151Y-055611X0669Y0669R270 S0      
+317M0006            Raspbe-16   D0394PA00X+046151Y-055611X0669Y0669R270 S0      
+317M0007            Raspbe-17   D0394PA00X+047151Y-054611X0669Y0669R270 S0      
+317M0008            Raspbe-20   D0394PA00X+048151Y-055611X0669Y0669R270 S0      
+317M0009            Raspbe-21   D0394PA00X+049151Y-054611X0669Y0669R270 S0      
+317M000A            Raspbe-25   D0394PA00X+051151Y-054611X0669Y0669R270 S0      
+317M000B            Raspbe-26   D0394PA00X+051151Y-055611X0669Y0669R270 S0      
+317M000C            Raspbe-27   D0394PA00X+052151Y-054611X0669Y0669R270 S0      
+317M000D            Raspbe-28   D0394PA00X+052151Y-055611X0669Y0669R270 S0      
+317M000E            Raspbe-29   D0394PA00X+053151Y-054611X0669Y0669R270 S0      
+317M000F            Raspbe-3    D0394PA00X+040151Y-054611X0669Y0669R270 S0      
+317M000G            Raspbe-30   D0394PA00X+053151Y-055611X0669Y0669R270 S0      
+317M000H            Raspbe-31   D0394PA00X+054151Y-054611X0669Y0669R270 S0      
+317M000I            Raspbe-32   D0394PA00X+054151Y-055611X0669Y0669R270 S0      
+317M000J            Raspbe-33   D0394PA00X+055151Y-054611X0669Y0669R270 S0      
+317M000K            Raspbe-34   D0394PA00X+055151Y-055611X0669Y0669R270 S0      
+317M000L            Raspbe-35   D0394PA00X+056151Y-054611X0669Y0669R270 S0      
+317M000M            Raspbe-36   D0394PA00X+056151Y-055611X0669Y0669R270 S0      
+317M000N            Raspbe-37   D0394PA00X+057151Y-054611X0669Y0669R270 S0      
+317M000O            Raspbe-38   D0394PA00X+057151Y-055611X0669Y0669R270 S0      
+317M000P            Raspbe-39   D0394PA00X+058151Y-054611X0669Y0669R270 S0      
+317M000Q            Raspbe-4    D0394PA00X+040151Y-055611X0669Y0669R270 S0      
+317M000R            Raspbe-40   D0394PA00X+058151Y-055611X0669Y0669R270 S0      
+317M000S            Raspbe-5    D0394PA00X+041151Y-054611X0669Y0669R270 S0      
+317M000T            Raspbe-7    D0394PA00X+042151Y-054611X0669Y0669R270 S0      
+317M000U            Raspbe-8    D0394PA00X+042151Y-055611X0669Y0669R270 S0      
+317M000V            U1    -3    D0394PA00X+070074Y-016180X0594Y0000R180 S0      
+317M000W            U1    -1    D0394PA00X+072074Y-016180X0594Y0594R180 S0      
+317M000X            U1    -2    D0394PA00X+071074Y-016180X0594Y0000R180 S0      
+367N/C              H1         MD1063UA00X+036843Y-016524X1063Y0000R000 S0      
+367N/C              H2         MD1063UA00X+076213Y-055894X1063Y0000R000 S0      
+367N/C              Raspbe     MD1083UA00X+037234Y-055111X1083Y0000R180 S0      
+367N/C              Raspbe     MD1083UA00X+060068Y-055111X1083Y0000R180 S0      
+367N/C              Raspbe     MD1083UA00X+037234Y-046056X1083Y0000R180 S0      
+367N/C              Raspbe     MD1083UA00X+060068Y-046056X1083Y0000R180 S0      
+317N/C              U1    -P1   D0984PA00X+076124Y-016680X1384Y0000R180 S0      
+317N/C              U1    -P2   D0984PA00X+076124Y-023680X1384Y0000R180 S0      
+317NET-(U1-LBO)     Raspbe-15   D0394PA00X+046151Y-054611X0669Y0669R270 S0      
+317NET-(U1-LBO)     U1    -6    D0394PA00X+067074Y-016180X0594Y0000R180 S0      
+999                                                                             

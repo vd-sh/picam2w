@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2",C_Disc_D5.0mm_W2.5mm_P2.50mm,2,0.1u,
+C3,CP_Radial_D5.0mm_P2.50mm,1,220u,
+CAMERABUTTON,SW_PUSH-12mm,1,SW_Push,
+DISPLAY,PinHeader_1x08_P2.54mm_Vertical,1,Conn_01x08,
+POWERSWITCH,SW_MINI-SPDT-SW,1,SW_SPDT,
+RASPBERRYPI2W,Raspberry_Pi_Zero_Socketed_THT_FaceDown_MountingHoles,1,~,
+U1,MODULE_2465,1,2465,
