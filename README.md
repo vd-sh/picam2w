@@ -2,7 +2,7 @@
 A pocket digital camera based on Raspberry Pi Zero for capturing some vintage styles.
 
 ## About
-PiCam2W is a custom digital camera featuring Raspberry Pi Zero 2W, 4.2in e-ink display, Raspberry camera module 3, a custom PCB bringing all components together, a custom enclosure with lanyard, stickers and some other electronic components. It is made for capturing some quick & different styles of image, featuring it as a cool, polished, DIY project. PiCam2W is made from scratch using KiCAD, Onshape and VS Code.
+PiCam2W is a custom digital camera featuring Raspberry Pi Zero 2W, a 4.2in e-ink display, Raspberry camera module 3, a custom PCB bringing all components together, a custom enclosure with a lanyard, stickers and some other electronic components. It is made for capturing some quick & different styles of images, featuring it as a cool, polished, DIY project. PiCam2W is made from scratch using KiCAD, Onshape and VS Code.
 
 ## Project Glimpse
 1. PCB schematic in KiCAD
@@ -100,12 +100,12 @@ picam2w/
 ```
 - Art/ includes sticker files and Assets/ has project images
 - Firmware/ has all the necessary firmware to flash your PiCam2W Raspberry Pi Zero 2W with.
-- Hardware/CAD/Collective/ has .step file of the overall PiCam2W design along with some additional 3d models used.
+- Hardware/CAD/Collective/ has a .step file of the overall PiCam2W design along with some additional 3d models used.
 - Hardware/CAD/Enclosure/ serves the .step files for the enclosure along with the assembly.
 - Hardware/PCB/ includes .kicad files which can be used to directly edit the PCB and schematic in KiCAD.
 - Hardware/PCB/3D-Models/ has all the additional 3d models attached with footprints of PCB components.
-- Hardware/PCB/Fabrication/ includes all the files required to get PiCam2W PCB fabricated. (Recommended to print only bare board, and hand solder the components)
-- Hope it helps navigating through the repository!
+- Hardware/PCB/Fabrication/ includes all the files required to get the PiCam2W PCB fabricated. (Recommended to print only the bare board and hand solder the components)
+- Hope it helps with navigating through the repository!
 
 ## View live in Onshape
 1. To view the Picam2W enclosure in Onshape, click [here!](https://cad.onshape.com/documents/237e0f530591f073aa084485/w/e6452f07190e13bea523a89b/e/7bd93aa2fafda8b71c0cf963)
@@ -116,9 +116,9 @@ picam2w/
     - [PiCam2W-Enclosure-Top.step](Hardware/CAD/Enclosure/PiCam2W-Enclosure-Top.step)
     - [PiCam2W-Enclosure-Bottom.step](Hardware/CAD/Enclosure/PiCam2W-Enclosure-Bottom.step)
     - [PiCam2W-Enclosure-PCB-Supports.step](Hardware/CAD/Enclosure/PiCam2W-Enclosure-PCB-Supports.step)
-2. Go to your 3D printing service website and get a print with the specs mentioned further below in README.
+2. Go to your 3D printing service website and get a print with the specs mentioned further below in the README.
 3. Download the KiCAD PCB project files i.e. [.kicad_sch](Hardware/PCB/PiCam2W.kicad_sch), [.kicad_pcb](Hardware/PCB/PiCam2W.kicad_pcb) and [.kicad_pro](Hardware/PCB/PiCam2W.kicad_pro)
-4. Import these files in KiCAD and edit them as you want!
+4. Import these files into KiCAD and edit them as you want!
 5. Export the fabrication files required by your fabrication service. This may include gerber.zip, pick_and_place.csv, bom.csv, etc. Make sure there are no DRC errors while exporting.
 6. Upload the gerber.zip as well as the fabrication files to your fabricator's service and use the specifications mentioned below. Fabricator recommended: [JLCPCB](https://jlcpcb.com).
 7. Order the components and other required materials mentioned in [bill of materials](BOM.csv).
