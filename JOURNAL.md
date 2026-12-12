@@ -1,7 +1,7 @@
 >**23 November 2026** <br>
 >**Journal 1** <br>
 >**~1 hr 5 mins** <br><br>
->Made the very first sketch of the camera in my notebook. The idea is a small pocket camera built around a Raspberry Pi Zero, with an e-paper screen on the back, one big shutter button and a power switch. Nothing more. The nice thing about e-paper is that it only does black and white dots, so every photo gets a grainy vintage look without any effort. Drew the front and back view a few times, with the lens in one corner and a hole for a lanyard in another. Looks messy but ig it will turn out good once designed.
+>Made the very first sketch of the camera in my notebook. The idea is a small pocket camera built around a Raspberry Pi Zero, with an e-paper screen on the back, one big shutter button and a power switch. Nothing more. The nice thing about e-paper is that it only does black-and-white dots, so every photo gets a grainy, vintage look with no effort. Drew the front and back views a few times, with the lens in one corner and a lanyard hole in the other. Looks messy but ig it will turn out good once designed.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-150956.png" alt="Joural Entry 1a" width="500">
 >
@@ -10,7 +10,7 @@
 >**Journal 2** <br>
 >**~1 hr 20 mins**
 >- Compared a few boards that could be the brain of the camera.
->- ESP32-CAM is very cheap but the photo quality is poor and I did not like how limited it is.
+>- ESP32-CAM is very cheap, but the photo quality is poor, and I did not like how limited it is.
 >- Pi Zero 2W has a proper camera port, Wi-Fi to see the photos on my phone, and I can write the firmware in Python. Going with this one.
 >- The Zero 2W I want does not come with the header soldered, so a separate 40-pin header will be needed.
 >
@@ -20,7 +20,7 @@
 >**24 November 2026** <br>
 >**Journal 3** <br>
 >**~1 hr 15 mins** <br><br>
->Looked into camera modules. The HQ camera is nice but it is big and needs a separate lens, which kills the pocket idea. Raspberry Pi Camera Module 3 is small, has 12 MP and autofocus, and it works with the Picamera2 library, so no weird driver stuff. Picked that. Also checked the pin and cable situation since the Zero has a smaller camera port than the bigger Pis.
+>Looked into camera modules. The HQ camera is nice, but it is big and needs a separate lens, which kills the pocket idea. Raspberry Pi Camera Module 3 is small, has 12 MP and autofocus, and it works with the Picamera2 library, so no weird driver stuff. Picked that. Also checked the pin and cable situation since the Zero has a smaller camera port than the bigger Pis.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-151740.png" alt="Joural Entry 3a" width="500">
 >
@@ -39,7 +39,7 @@
 >**24 November 2026** <br>
 >**Journal 5** <br>
 >**~1 hr 25 mins** <br><br>
->Pi Zero 2W can pull quite a bit when the camera is running so I needed a proper boost converter and not just a random one. PowerBoost 1000C gives 5V at 1A, charges the LiPo through USB and also has an LBO pin that goes low when the battery is low, which I can read from a GPIO for a low battery warning. For the battery I will use two thin 523450 cells together instead of one, so it lasts longer on a day out.
+>Pi Zero 2W can pull quite a bit when the camera is running, so I needed a proper boost converter and not just a random one. PowerBoost 1000C gives 5V at 1A, charges the LiPo through USB and also has an LBO pin that goes low when the battery is low, which I can read from a GPIO for a low battery warning. For the battery I will use two thin 523450 cells together instead of one, so it lasts longer on a day out.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-152209.png" alt="Joural Entry 5a" width="500">
 >
@@ -49,7 +49,7 @@
 >**25 November 2026** <br>
 >**Journal 6** <br>
 >**~1 hr 10 mins** <br><br>
->Spent time finding where to actually buy everything. Checked Amazon.in for the Pi, camera, display, SD card, batteries and screws, and Robu for the PowerBoost, buttons and headers. Several things were out of stock or had silly prices, still I had to select prices marked very high than what it should usually because most components were out of stock.
+>Spent time finding where to actually buy everything. Checked Amazon for the Pi, camera, display, SD card, batteries and screws, and Robu for the PowerBoost, buttons and headers. Several things were out of stock or had silly prices, still I had to select prices marked very high than what it should usually because most components were out of stock.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-152728.png" alt="Joural Entry 6a" width="500">
 >
@@ -57,12 +57,12 @@
 >**25 November 2026** <br>
 >**Journal 7** <br>
 >**~1 hr 35 mins** <br><br>
->Drafted the first BOM in a spreadsheet with item, quantity, price in USD and link. The first total went above what I wanted, so I went through it line by line. Swapped some parts for cheaper packs, dropped a few extras, and moved the optional stuff (tools, lanyard) to its own rows so people can skip them. Ultimately the total price is way beyond expectations just due to expensive adafruit booster, raspi and the cam module 3.
+>Drafted the first BOM in a spreadsheet with item, quantity, price in USD and link. The first total went above what I wanted, so I went through it line by line. Swapped some parts for cheaper packs, dropped a few extras, and moved the optional stuff (tools, lanyard) to its own rows so people can skip them. Ultimately the total price is way beyond expectations just due to the expensive Adafruit booster, raspi and the cam module 3.
 ---
 >**25 November 2026** <br>
 >**Journal 8** <br>
 >**~55 mins** <br><br>
->The enclosure and pcb price is only a guess for now since I have not designed it yet. I will update it after designing. Researched material for the enclosure and correct settings for PCB manufacturing for a PiCam2W so I can take care while designing.
+>The enclosure and PCB price is only a guess for now since I have not designed it yet. I will update it after designing. Researched material for the enclosure and correct settings for PCB manufacturing for a PiCam2W so I can take care while designing.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-153321.png" alt="Joural Entry 8a" width="500">
 >
@@ -99,7 +99,7 @@
 >**27 November 2026** <br>
 >**Journal 12** <br>
 >**~1 hr** <br><br>
->Power section of the schematic. Added the PowerBoost header, the slide switch, the battery connector, the 220uF capacitor near the 5V output and the two 0.1uF decoupling capacitors. 5V and GND go to the Pi through the header pins. Made a mistake and used the wrong header pins for 5V the first time, fixed it after checking the pinout again.
+>Power section of the schematic. Added the PowerBoost header, the slide switch, the battery connector, the 220uF capacitor near the 5V output and the two 0.1uF decoupling capacitors. 5V and GND go to the Pi through the header pins. Made a mistake and used the wrong header pins for 5V the first time; fixed it after checking the pinout again.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-162910.png" alt="Joural Entry 12a" width="500">
 >
@@ -111,7 +111,7 @@
 >- Made a custom footprint for the PowerBoost pins using the dimension drawing from Adafruit.
 >- Printed the footprint 1:1 on paper and held the real dimensions next to it, the first try was a bit off. Redid it.
 >- Chose the footprints for the 12mm button and the slide switch by going through their datasheets.
->- Display connector is just an 8 pin 2.54 mm row since the module comes with a cable.
+>- Display connector is just an 8-pin 2.54 mm row since the module comes with a cable.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-163237.png" alt="Joural Entry 13a" width="500">
 >
@@ -176,17 +176,17 @@
 >**30 November 2026** <br>
 >**Journal 21** <br>
 >**~1 hr 15 mins** <br><br>
->Before ordering anything I went through the whole schematic again with the pinout and the display datasheet open side by side. Found a real mistake: RST and BUSY were swapped on the display connector. The board would have never refreshed the screen. Fixed the schematic and updated the netlist.
+>Before ordering anything, I went through the whole schematic again with the pinout and the display datasheet open side by side. Found a real mistake: RST and BUSY were swapped on the display connector. The board would have never refreshed the screen. Fixed the schematic and updated the netlist.
 ---
 >**30 November 2026** <br>
 >**Journal 22** <br>
 >**~1 hr** <br><br>
->Rerouted the two display lines after the swap. It broke a nearby track so I had to redo a small area around the connector. Ran DRC again, clean.
+>Rerouted the two display lines after the swap. It broke a nearby track, so I had to redo a small area around the connector. Ran DRC again, clean.
 ---
 >**30 November 2026** <br>
 >**Journal 23** <br>
 >**~1 hr 40 mins** <br><br>
->Went looking for 3D models. Almost all of the were found on GRAB CAD and a few sketchfab. Saved all of them as .step files in the project folder as well as attched to the footprint of components. Some were found by default in KiCAD. Took very long cause I had to manually place everything on the board with very minute changes in x-y-z positions.
+>Went looking for 3D models. Almost all of them were found on GRAB CAD and a few on Sketchfab. Saved all of them as .step files in the project folder as well as attached them to the footprint of components. Some were found by default in KiCAD. Took very long cause I had to manually place everything on the board with very minute changes in x-y-z positions.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-165525.png" alt="Joural Entry 23a" width="500">
 >
@@ -222,7 +222,7 @@
 >**1 December 2026** <br>
 >**Journal 26** <br>
 >**~1 hr** <br><br>
->Planned the firmware before writing a line. Drew a small flow: start the display, start the camera, then loop and wait for the button. On press take a photo, save it and show it on the screen. Decided on Python with Picamera2, gpiozero and Pillow, plus the Waveshare driver for the screen. A small Flask page will let me view the photos from my phone.
+>Planned the firmware before writing a line. Drew a small flow: start the display, start the camera, then loop and wait for the button. On press, take a photo, save it and show it on the screen. Decided on Python with Picamera2, gpiozero and Pillow, plus the Waveshare driver for the screen. A small Flask page will let me view the photos from my phone.
 ---
 >**2 December 2026** <br>
 >**Journal 27** <br>
@@ -237,7 +237,7 @@
 >**2 December 2026** <br>
 >**Journal 29** <br>
 >**~1 hr 35 mins** <br><br>
->Wrote the part that shows the photo on the e-paper. A 12 MP JPEG is heavy for the Pi Zero, so I load it in a reduced size first, fit it to 400 x 300, boost the contrast and then convert it to 1 bit. Tried the same steps on my laptop with some sample photos to see how the dots look. Contrast boost worked quite.
+>Wrote the part that shows the photo on the e-paper. A 12 MP JPEG is heavy for the Pi Zero, so I load it in at a reduced size first, fit it to 400 x 300, boost the contrast and then convert it to 1 bit. Tried the same steps on my laptop with some sample photos to see how the dots look. Contrast boost worked quite.
 ---
 >**3 December 2026** <br>
 >**Journal 30** <br>
@@ -254,12 +254,12 @@
 >**3 December 2026** <br>
 >**Journal 32** <br>
 >**~1 hr** <br><br>
->Wrote log_setup.py. A log file that grows forever wont be great for storing manners, so I made a small handler that trims the file to the last 1 MB when it reaches 5 MB. The camera and the web page both use it, so everything ends up in one log which is easy to read when something goes wrong.
+>Wrote log_setup.py. A log file that grows forever won't be great for storing manners, so I made a small handler that trims the file to the last 1 MB when it reaches 5 MB. The camera and the web page both use it, so everything ends up in one log which is easy to read when something goes wrong.
 ---
 >**4 December 2026** <br>
 >**Journal 33** <br>
 >**~1 hr 25 mins** <br><br>
->Made the camera behave like a real device. Handled the stop signals so it shows "Shut down" on the screen and closes the camera and pins properly. If something unexpected happens it shows an error screen instead of staying blank. Wrote two systemd service files, one for the camera and one for the web page, so both start by themselves on boot.
+>Made the camera behave like a real device. Handled the stop signals so it shows "Shut down" on the screen and closes the camera and pins properly. If something unexpected happens, it shows an error screen instead of staying blank. Wrote two systemd service files, one for the camera and one for the web page, so both start by themselves on boot.
 ---
 >**4 December 2026** <br>
 >**Journal 34** <br>
@@ -269,7 +269,7 @@
 >**4 December 2026** <br>
 >**Journal 35** <br>
 >**~1 hr 10 mins** <br><br>
->The grid loaded the full photos, which would be painfully slow on a Zero 2W. Added small thumbnail and preview copies that are made once and saved in a cache folder. Another thing I fixed was two requests making the same thumbnail at the same time and ending up with a half written file. Now each one writes to its own temp file and then replaces the real one.
+>The grid loaded the full photos, which would be painfully slow on a Zero 2W. Added small thumbnail and preview copies that are made once and saved in a cache folder. Another thing I fixed was two requests making the same thumbnail at the same time and ending up with a half-written file. Now each one writes to its own temp file and then replaces the real one.
 ---
 >**5 December 2026** <br>
 >**Journal 36** <br>
@@ -294,7 +294,7 @@
 >**6 December 2026** <br>
 >**Journal 39** <br>
 >**~1 hr 10 mins** <br><br>
->Planned the enclosure first. Imported the pcb .step file in Onshape to get a better refernece while making the enclosure. Decided where the lens, the button, the slide switch and the charging port will be, and put the lanyard holes in the corners.
+>Planned the enclosure first. Imported the pcb .step file into Onshape to get a better reference while making the enclosure. Decided where the lens, the button, the slide switch and the charging port will be, and put the lanyard holes in the corners.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-171339.png" alt="Joural Entry 39a" width="500">
 >
@@ -336,7 +336,7 @@
 >**7 December 2026** <br>
 >**Journal 44** <br>
 >**~1 hr 25 mins** <br><br>
->Added the small details. Hollows in the corner for the lanyard, an opening on the side for the USB charging port and a clean space around the slide switch. The lanyard hole had to be moved twice because it was too close to the wall. As well as defined a new plane for the port cut sketch so that deleting the refernece pcb .step import does not give a missing entity error.
+>Added the small details. Hollows in the corner for the lanyard, an opening on the side for the USB charging port and a clean space around the slide switch. The lanyard hole had to be moved twice because it was too close to the wall. As well as defining a new plane for the port cut sketch so that deleting the reference pcb .step import does not give a missing entity error.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-171923.png" alt="Joural Entry 44a" width="500">
 >
@@ -352,7 +352,7 @@
 >**8 December 2026** <br>
 >**Journal 46** <br>
 >**~2 hrs 20 mins** <br><br>
->Made one big assembly with everything: PCB, Pi, display, camera, batteries, top and bottom shells and the supports. Mated the parts and checked for interference. Fixed two small overlaps. This is the overall design file which I will keep in the Collective folder. I had to get the 3d models of the pi cam module 3 and the battery from grabcad along with some additionals.
+>Made one big assembly with everything: PCB, Pi, display, camera, batteries, top and bottom shells and the supports. Mated the parts and checked for interference. Fixed two small overlaps. This is the overall design file which I will keep in the Collective folder. I had to get the 3d models of the Pi Cam Module 3 and the battery from GrabCAD along with some additional ones.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-172259.png" alt="Joural Entry 46a" width="500">
 >
@@ -380,7 +380,7 @@
 >**9 December 2026** <br>
 >**Journal 49** <br>
 >**~1 hr** <br><br>
->I didn't knew a perfect way of sticking the stickers on the overall model of PiCam2W so I just made a panel with a very tiny extrusion and added the images on them as a decal in Onshape. Though its just for viewing cause exporting the model does not preserve the sticker decals.
+>I didn't know a perfect way of sticking the stickers on the overall model of PiCam2W, so I just made a panel with a very tiny extrusion and added the images on it as a decal in Onshape. Though it's just for viewing cause exporting the model does not preserve the sticker decals.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-174041.png" alt="Joural Entry 49a" width="500">
 >
@@ -396,7 +396,7 @@
 >**10 December 2026** <br>
 >**Journal 51** <br>
 >**~2 hrs 10 mins** <br><br>
->Rendered the front and back of the PCB in Blender. Fiddled with lights, the board color and the camera angle. Rendering took long on my laptop, so I lowered the sample count and used denoise instead of waiting forever. Being a beginner in blender the controls were out and I didnt even understand the settings, ultimately made it very difficult for me to render those 4 images. Eventually, Worth it. Huge thanks to my friend @oru for helping me with the renderings <3
+>Rendered the front and back of the PCB in Blender. Fiddled with lights, the board color and the camera angle. Rendering took long on my laptop, so I lowered the sample count and used denoise instead of waiting forever. Being a beginner in Blender, I didn't know the controls were out, and I didn't even understand the settings, which ultimately made it very difficult for me to render those 4 images. Eventually, Worth it. Huge thanks to my friend @oru for helping me with the renderings <3
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-174659.png" alt="Joural Entry 51a" width="500">
 >
@@ -420,7 +420,7 @@
 >**11 December 2026** <br>
 >**Journal 53** <br>
 >**~1 hr 20 mins** <br><br>
->Final pass on the BOM. Opened every link again, checked the prices and the quantities and fixed a couple that changed. Added shipping and taxes ($22) and made the total ($287). Exported BOM.csv and made the table for the README as well using a web based tool tableconvert.
+>Final pass on the BOM. Opened every link again, checked the prices and the quantities and fixed a couple that changed. Added shipping and taxes ($22) and made the total ($287). Exported BOM.csv and made the table for the README as well using a web-based tool tableconvert.
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-12-12-175130.png" alt="Joural Entry 53a" width="500">
 >
@@ -436,7 +436,7 @@
 >**12 December 2026** <br>
 >**Journal 55** <br>
 >**~1 hr 45 mins** <br><br>
->Wrote the README. Retook the KiCad and Onshape screenshots, added the renders, wrote the repository structure and the steps to make PiCam2W, including the firmware setup from flashing the SD card to the final reboot. Added the fabrication specs and the BOM table, and the Onshape links. Read it once from the top as if I was a stranger, and fixed a few unclear lines. Nearing to the end of project this turned out to be a very polished pocket camera.
+>Wrote the README. Retook the KiCad and Onshape screenshots, added the renders, wrote the repository structure and the steps to make PiCam2W, including the firmware setup from flashing the SD card to the final reboot. Added the fabrication specs and the BOM table, and the Onshape links. Read it once from the top as if I was a stranger, and fixed a few unclear lines. Near the end of the project, this turned out to be a very polished pocket camera.
 ---
 >**Summary:**<br>
->Worked about 85 hrs over three weeks. Loved the process; sketching, searching parts, the BOM and fabrication quotes, schematic, PCB, firmware, enclosure, stickers, renders and README. Outcome: a pocket camera ready to be fabricated and built:p
+>Worked about 85 hrs over three weeks. Loved the process: sketching, searching for parts, the BOM and fabrication quotes, schematic, PCB, firmware, enclosure, stickers, renders and README. Outcome: a pocket camera ready to be fabricated and built:p
