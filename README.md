@@ -2,10 +2,10 @@
 A pocket digital camera based on Raspberry Pi Zero for capturing some vintage styles.
 
 ## About
-PiCam2W is a custom digital camera featuring Raspberry Pi Zero 2W, a 4.2in e-ink display, Raspberry camera module 3, a custom PCB bringing all components together, a custom enclosure with a lanyard, stickers and some other electronic components. It is made for capturing some quick & different styles of images, featuring it as a cool, polished, DIY project. PiCam2W is made from scratch using KiCAD, Onshape and VS Code.
+PiCam2W is a custom digital camera featuring Raspberry Pi Zero 2W, a 4.2in e-ink display, Raspberry Pi Camera Module 3, a custom PCB bringing all components together, a custom enclosure with a lanyard, stickers, and some other electronic components. It is made for capturing some quick & different styles of images, featuring it as a cool, polished, DIY project. PiCam2W is made from scratch using KiCad, Onshape, and VS Code.
 
 ## Project Glimpse
-1. PCB schematic in KiCAD
+1. PCB schematic in KiCad
 
     <img src="Assets/Screenshot-2026-12-12-113645.png" alt="PCB schematic in KiCAD" width="550">
     <br><br>
@@ -60,22 +60,22 @@ PiCam2W is a custom digital camera featuring Raspberry Pi Zero 2W, a 4.2in e-ink
     <img src="Assets/Screenshot-2026-12-12-115645.png" alt="Firmware in Code" width="550">
     <br><br>
 
-12. Blender rendered image of the PCB (Front)
+12. Blender-rendered image of the PCB (Front)
 
     <img src="Assets/PiCam2W_PCB_Render_Front.png" alt="Blender rendered image of the PCB (Front)" width="550">
     <br><br>
 
-13. Blender rendered image of the PCB (Back)
+13. Blender-rendered image of the PCB (Back)
 
     <img src="Assets/PiCam2W_PCB_Render_Back.png" alt="Blender rendered image of the PCB (Back)" width="550">
     <br><br>
 
-14. Blender rendered image of PiCam2W (Front)
+14. Blender-rendered image of PiCam2W (Front)
 
     <img src="Assets/PiCam2W_Overall_Render_Front.png" alt="Blender rendered image of PiCam2W (Front)" width="550">
     <br><br>
 
-15. Blender rendered image of PiCam2W (Back)
+15. Blender-rendered image of PiCam2W (Back)
 
     <img src="Assets/PiCam2W_Overall_Render_Back.png" alt="Blender rendered image of PiCam2W (Back)" width="550">
     <br><br>
@@ -98,13 +98,13 @@ picam2w/
 ├── LICENSE
 └── README.md
 ```
-- Art/ includes sticker files and Assets/ has project images
+- Art/ includes sticker files, and Assets/ has project images
 - Firmware/ has all the necessary firmware to flash your PiCam2W Raspberry Pi Zero 2W with.
 - Hardware/CAD/Collective/ has a .step file of the overall PiCam2W design along with some additional 3d models used.
 - Hardware/CAD/Enclosure/ serves the .step files for the enclosure along with the assembly.
 - Hardware/PCB/ includes .kicad files which can be used to directly edit the PCB and schematic in KiCAD.
 - Hardware/PCB/3D-Models/ has all the additional 3d models attached with footprints of PCB components.
-- Hardware/PCB/Fabrication/ includes all the files required to get the PiCam2W PCB fabricated. (Recommended to print only the bare board and hand solder the components)
+- Hardware/PCB/Fabrication/ includes all the files required to get the PiCam2W PCB fabricated. (Recommended to print only the bare board and hand-solder the components)
 - Hope it helps with navigating through the repository!
 
 ## View live in Onshape
@@ -130,7 +130,7 @@ picam2w/
     ---
 
     **1. Flash the SD card**<br>
-    1. Open Raspberry Pi Imager and choose your Pi model, Raspberry Pi OS (Lite is fine) and the SD card.
+    1. Open Raspberry Pi Imager and choose your Pi model, Raspberry Pi OS (Lite is fine), and the SD card.
     2. Click **Next**, then **Edit Settings**.
     3. Under **General**, set the username to `pi` and choose a password.
     4. Enter your Wi-Fi name and password.
@@ -166,10 +166,10 @@ picam2w/
     ---
 
 12. Once done with the firmware, mount your components using the screws and the printed PCB supports.
-13. Now mount the PCB in the enclosure. Ensure it fits well and then using the printed PCB mount supports and superglue stick it firm in the enclosure and close the enclosure.
+13. Now mount the PCB in the enclosure. Ensure it fits well and then, using the printed PCB mount supports and superglue, stick it firmly in the enclosure and close the enclosure.
 14. Get the stickers printed and paste them onto the enclosure as you wish! The sheet is shown below :p <br><br>
     <img src="Art/PiCam2W-Sticker-Sheet.png" alt="PiCam2W Sticker Sheet" width="350">
-15. If you wish to go with a lanyard for PiCam2W make sure to order it right away and attach it through the hollows in the corner of enclosure!
+15. If you wish to go with a lanyard for PiCam2W, make sure to order it right away and attach it through the hollows in the corner of the enclosure!
 16. Go capture your first PiCam2W shot!!
 
 ## Fabrication Specs
