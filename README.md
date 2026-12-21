@@ -208,8 +208,9 @@ picam2w/
 | 16      | Custom Enclosure (PLA 100gm)                             | 1        | 9           | 9                 | https://robu.in                                                                                   |
 | 17      | Basic Tools and Supplies (Optional)                      | 1        | 17          | 17                | https://amzn.in/d/08UVxNFR                                                                        |
 | 18      | Lanyard (Optional)                                       | 1        | 2           | 2                 | https://amzn.in/d/00Mh3uK8                                                                        |
+| 19      | Custom Sticker Sheet Print (Optional)                    | 1        | ~2          | ~2                | Any local store or https://www.canva.com/                                                         |
 |         | Shipping and Taxes                                       |          |             | 22                |                                                                                                   |
-|         | Total                                                    |          |             | 287               |                                                                                                   |
+|         | Total                                                    |          |             | 289               |                                                                                                   |
 
 ## License
 [MIT](LICENSE)- Use, modify, share as you like!
