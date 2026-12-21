@@ -167,7 +167,8 @@ picam2w/
 
 12. Once done with the firmware, mount your components using the screws and the printed PCB supports.
 13. Now mount the PCB in the enclosure. Ensure it fits well and then using the printed PCB mount supports and superglue stick it firm in the enclosure and close the enclosure.
-14. Get the stickers printed and paste them onto the enclosure as you wish!
+14. Get the stickers printed and paste them onto the enclosure as you wish! The sheet is shown below :p <br><br>
+    <img src="Art/PiCam2W-Sticker-Sheet.png" alt="PiCam2W Sticker Sheet" width="350">
 15. If you wish to go with a lanyard for PiCam2W make sure to order it right away and attach it through the hollows in the corner of enclosure!
 16. Go capture your first PiCam2W shot!!
 
