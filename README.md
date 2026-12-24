@@ -94,7 +94,6 @@ picam2w/
 │       ├── 3D-Models/
 │       └── Fabrication/
 ├── BOM.csv
-├── JOURNAL.md
 ├── LICENSE
 └── README.md
 ```
