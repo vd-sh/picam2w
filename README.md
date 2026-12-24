@@ -187,6 +187,10 @@ picam2w/
     - Finish: HASL (With lead)
     - Via Covering: Untented
 
+3. Sticker Sheet:
+    - Color: CMYK
+    - Sheet: Landscape (A5)
+
 ## [BOM](BOM.csv) as a table
 | Sr. No. | Item                                                     | Quantity | Price (USD) | Total Price (USD) | Link                                                                                              |
 |---------|----------------------------------------------------------|----------|-------------|-------------------|---------------------------------------------------------------------------------------------------|
